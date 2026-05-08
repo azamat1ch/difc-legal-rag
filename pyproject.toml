@@ -1,0 +1,16 @@
+[project]
+name = "agentic-legal-rag"
+version = "0.1.0"
+description = "Workspace for the Agentic Legal RAG Challenge"
+requires-python = ">=3.11"
+dependencies = [
+    "cerebras-cloud-sdk>=1.0.0",
+    "datalab-python-sdk>=0.3.0",
+    "google-genai>=1.0.0",
+    "isaacus>=0.20.0",
+    "requests>=2.31.0",
+    "sqlite-vec>=0.1.6",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
